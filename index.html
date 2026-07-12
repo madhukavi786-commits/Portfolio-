@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Portfolio of Madhumitha Prabu - Aspiring Software Developer & UI/UX Designer. Explore my projects, skills, education, and achievements.">
+    <title>Madhumitha Prabu | Portfolio</title>
+    <!-- Google Fonts: Poppins (Headings), Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- STICKY NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">&lt;</span>Madhumitha<span class="logo-accent"> /&gt;</span>
+            </a>
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation" id="navToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <div class="nav-menu" id="navMenu">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#internships" class="nav-link">Internships</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#leadership" class="nav-link">Leadership</a>
+                <a href="#achievements" class="nav-link">Achievements</a>
+                <a href="#contact" class="nav-link nav-btn">Contact Me</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-bg-glow"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge animate-fade-in">
+                                  </div>
+                <h1 class="hero-title animate-slide-up">
+                    Hi, I'm <span class="text-gradient">Madhumitha Prabu</span>
+                </h1>
+                <h2 class="hero-subtitle animate-slide-up delay-1">
+                    Aspiring Software Developer & UI/UX Designer
+                </h2>
+                <p class="hero-description animate-slide-up delay-2">
+                    I design modern, intuitive digital experiences and build robust, full-stack software solutions. Combining computer science principles with creative UI/UX design.
+                </p>
+                <div class="hero-ctas animate-slide-up delay-3">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Projects</span>
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <span>Let's Connect</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual animate-fade-in delay-2">
+                <div class="profile-card-wrapper">
+                    <div class="profile-card-glow"></div>
+                    <div class="profile-card">
+                        <div class="profile-image-container">
+                            <img src="images/profile.jpg.jpeg" alt="Madhumitha Prabu" class="profile-img" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1496359142-b8d87734a5a2?q=0&w=600&auto=format&fit=crop'">
+                        </div>
+                        <div class="profile-info">
+                            <h3 class="profile-name">Madhumitha Prabu</h3>
+                            <p class="profile-tagline">B.E. Computer Science & Design</p>
+                            <div class="profile-status">
+                                <span class="status-indicator online"></span>
+                                <span class="status-text">Salem, TN, India</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span class="scroll-text">Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- ABOUT ME SECTION -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">About Me</h2>
+                <div class="section-subtitle">My professional philosophy and identity</div>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card intro-card glass-card animate-on-scroll">
+                    <div class="card-icon-wrapper">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="card-icon"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    </div>
+                    <h3>Who Am I?</h3>
+                    <p class="about-text">
+                        I am Madhumitha Prabu, a motivated and enthusiastic Computer Science and Design student at K.S.R. College of Engineering. I possess a strong interest in software development and UI/UX design. 
+                    </p>
+                    <p class="about-text">
+                        I strive to apply my technical skills, gain hands-on industry experience, and contribute to innovative projects while continuously learning and growing. I approach every challenge as an opportunity to innovate and improve.
+                    </p>
+                </div>
+
+                <div class="about-card details-card glass-card animate-on-scroll">
+                    <div class="card-icon-wrapper">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="card-icon"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>Personal Details</h3>
+                    <ul class="details-list">
+                        <li>
+                            <span class="detail-label">Location</span>
+                            <span class="detail-val">Salem, Tamil Nadu, India</span>
+                        </li>
+                        <li>
+                            <span class="detail-label">Current Academic Year</span>
+                            <span class="detail-val">III Year (B.E. CSD)</span>
+                        </li>
+                        <li>
+                            <span class="detail-label">Expected Graduation</span>
+                            <span class="detail-val">May 2028</span>
+                        </li>
+                        <li>
+                            <span class="detail-label">Languages</span>
+                            <span class="detail-val">Tamil (Native), English (Proficient)</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="strengths-wrapper animate-on-scroll">
+                <h3 class="strengths-title">Core Strengths</h3>
+                <div class="strengths-grid">
+                    <div class="strength-pill">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="strength-icon"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                        <span>Quick Learner</span>
+                    </div>
+                    <div class="strength-pill">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="strength-icon"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M12 6v6l4 2"/></svg>
+                        <span>Problem Solving</span>
+                    </div>
+                    <div class="strength-pill">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="strength-icon"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        <span>Team Collaboration</span>
+                    </div>
+                    <div class="strength-pill">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="strength-icon"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+                        <span>Leadership</span>
+                    </div>
+                    <div class="strength-pill">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="strength-icon"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/></svg>
+                        <span>Adaptability</span>
+                    </div>
+                    <div class="strength-pill">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="strength-icon"><path d="M12 2a10 10 0 0 1 10 10c0 5.523-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2z"/><path d="M12 6v6l4 2"/></svg>
+                        <span>Creativity</span>
+                    </div>
+                    <div class="strength-pill">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="strength-icon"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"/></svg>
+                        <span>Positive Attitude</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section class="education section" id="education">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Education</h2>
+                <div class="section-subtitle">Academic background and current milestones</div>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="education-container">
+                <!-- Current College Card -->
+                <div class="edu-main-card glass-card animate-on-scroll">
+                    <div class="edu-card-decor"></div>
+                    <div class="edu-card-content">
+                        <div class="edu-badge">Undergraduate</div>
+                        <h3 class="edu-degree">B.E. - Computer Science and Design</h3>
+                        <h4 class="edu-college">K.S.R. College of Engineering</h4>
+                        <div class="edu-meta-grid">
+                            <div class="edu-meta-item">
+                                <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                                <span>Current: III Year</span>
+                            </div>
+                            <div class="edu-meta-item">
+                                <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/></svg>
+                                <span>Graduation: 2028</span>
+                            </div>
+                            <div class="edu-meta-item highlight">
+                                <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+                                <span>CGPA: 8.49</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Previous Schooling Cards -->
+                <div class="edu-school-grid">
+                    <div class="edu-school-card glass-card animate-on-scroll">
+                        <div class="school-icon">
+                            <span>12<sup>th</sup></span>
+                        </div>
+                        <div class="school-info">
+                            <h4>Higher Secondary Schooling</h4>
+                            <p>Tagore Matriculation School, Deviyakurichi</p>
+                            <p>Completed with major focus on Physics, Chemistry, and Mathematics.</p>
+                            <div class="school-percentage">81% Achieved</div>
+                        </div>
+                    </div>
+
+                    <div class="edu-school-card glass-card animate-on-scroll">
+                        <div class="school-icon">
+                            <span>10<sup>th</sup></span>
+                        </div>
+                        <div class="school-info">
+                            <h4>Secondary School Certificate</h4>
+                            <p>Tagore Matriculation School, Deviyakurichi</p>
+                            <p>Foundation education under State Board Curriculum.</p>
+                            <div class="school-percentage">88.6% Achieved</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS SECTION -->
+    <section class="skills section" id="skills">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Technical Skills & Tools</h2>
+                <div class="section-subtitle">Proficiencies in programming languages, design systems, and software</div>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Skill Set Column 1 -->
+                <div class="skills-column glass-card animate-on-scroll">
+                    <h3 class="skills-col-title">Core Development</h3>
+                    
+                    <div class="skill-item">
+                        <div class="skill-meta">
+                            <span class="skill-name">Java (Core & Full Stack)</span>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="skill-progress-bg">
+                            <div class="skill-progress-bar" data-width="85%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-meta">
+                            <span class="skill-name">C Programming</span>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                        <div class="skill-progress-bg">
+                            <div class="skill-progress-bar" data-width="80%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-meta">
+                            <span class="skill-name">HTML5 & CSS3</span>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="skill-progress-bg">
+                            <div class="skill-progress-bar" data-width="90%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-meta">
+                            <span class="skill-name">JavaScript (Basics)</span>
+                            <span class="skill-percent">75%</span>
+                        </div>
+                        <div class="skill-progress-bg">
+                            <div class="skill-progress-bar" data-width="75%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skill Set Column 2 -->
+                <div class="skills-column glass-card animate-on-scroll">
+                    <h3 class="skills-col-title">Design & Architecture</h3>
+
+                    <div class="skill-item">
+                        <div class="skill-meta">
+                            <span class="skill-name">UI/UX Design (Figma)</span>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="skill-progress-bg">
+                            <div class="skill-progress-bar" data-width="85%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-meta">
+                            <span class="skill-name">SQL Database Management</span>
+                            <span class="skill-percent">70%</span>
+                        </div>
+                        <div class="skill-progress-bg">
+                            <div class="skill-progress-bar" data-width="70%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-meta">
+                            <span class="skill-name">Python (Basics)</span>
+                            <span class="skill-percent">65%</span>
+                        </div>
+                        <div class="skill-progress-bg">
+                            <div class="skill-progress-bar" data-width="65%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-meta">
+                            <span class="skill-name">Git & GitHub (Basics)</span>
+                            <span class="skill-percent">75%</span>
+                        </div>
+                        <div class="skill-progress-bg">
+                            <div class="skill-progress-bar" data-width="75%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tools Section -->
+            <div class="tools-wrapper animate-on-scroll">
+                <h3 class="tools-title">Familiar Tools & Technologies</h3>
+                <div class="tools-grid">
+                    <div class="tool-card glass-card">
+                        <div class="tool-icon-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="tool-svg"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+                        </div>
+                        <span class="tool-name">VS Code</span>
+                    </div>
+                    <div class="tool-card glass-card">
+                        <div class="tool-icon-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="tool-svg"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                        </div>
+                        <span class="tool-name">Eclipse</span>
+                    </div>
+                    <div class="tool-card glass-card">
+                        <div class="tool-icon-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="tool-svg"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20z"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg>
+                        </div>
+                        <span class="tool-name">Figma</span>
+                    </div>
+                    <div class="tool-card glass-card">
+                        <div class="tool-icon-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="tool-svg"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+                        </div>
+                        <span class="tool-name">MySQL</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERNSHIPS SECTION -->
+    <section class="internships section" id="internships">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Internships</h2>
+                <div class="section-subtitle">Real-world experience gained through industry roles</div>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="timeline-container">
+                <div class="timeline-line"></div>
+
+                <!-- Internship 1 -->
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot-outer">
+                        <div class="timeline-dot"></div>
+                    </div>
+                    <div class="timeline-content-wrapper">
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-header">
+                                <span class="timeline-date">1 Month</span>
+                                <h3 class="timeline-title">Java Full Stack Development Intern</h3>
+                            </div>
+                            <p class="timeline-company">Software Development Experience</p>
+                            <ul class="timeline-bullets">
+                                <li>Learned Core Java, JDBC, SQL database engines, and full stack development paradigms.</li>
+                                <li>Developed Java-based mini-applications to solidify OOP concepts and data handling.</li>
+                                <li>Gained practical experience integrating frontend layouts with backend database logic.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Internship 2 -->
+                <div class="timeline-item animate-on-scroll">
+                    <div class="timeline-dot-outer">
+                        <div class="timeline-dot"></div>
+                    </div>
+                    <div class="timeline-content-wrapper">
+                        <div class="timeline-content glass-card">
+                            <div class="timeline-header">
+                                <span class="timeline-date">1 Month</span>
+                                <h3 class="timeline-title">Web Development Intern</h3>
+                            </div>
+                            <p class="timeline-company">Frontend Engineering Experience</p>
+                            <ul class="timeline-bullets">
+                                <li>Developed responsive web pages using clean HTML5 markup and modern CSS3 techniques.</li>
+                                <li>Acquired detailed frontend development core concepts and interactive website design skills.</li>
+                                <li>Built multiple mini web development projects to validate layouts across diverse resolutions.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="projects section" id="projects">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="section-subtitle">Selected works of software development and UI/UX design</div>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1: Medicare -->
+                <div class="project-card-v2 glass-card animate-on-scroll">
+                    <div class="project-card-header">
+                        <div class="project-status-badge">App Development</div>
+                        <svg class="project-card-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                    </div>
+                    <div class="project-card-body">
+                        <h3 class="project-name">Medicare</h3>
+                        <p class="project-desc">A healthcare-based application designed with a streamlined, user-friendly portal interface for managing medical profiles and appointments.</p>
+                        <div class="project-tags">
+                            <span class="tag">Java</span>
+                            <span class="tag">UI Design</span>
+                            <span class="tag">Database</span>
+                        </div>
+                    </div>
+                    <div class="project-card-footer">
+                        <button class="btn btn-card" onclick="alert('Medicare project preview is currently offline. Code repo can be queried via contacts!')">
+                            <span>View Details</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 2: FabricHub -->
+                <div class="project-card-v2 glass-card animate-on-scroll">
+                    <div class="project-card-header">
+                        <div class="project-status-badge">E-Commerce UI</div>
+                        <svg class="project-card-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                    </div>
+                    <div class="project-card-body">
+                        <h3 class="project-name">FabricHub</h3>
+                        <p class="project-desc">A professional marketplace platform designed specifically for managing, exploring, and categorizing specialized fabric products and materials.</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML & CSS</span>
+                            <span class="tag">UI/UX</span>
+                            <span class="tag">Figma</span>
+                        </div>
+                    </div>
+                    <div class="project-card-footer">
+                        <button class="btn btn-card" onclick="alert('FabricHub project preview is currently offline. Code repo can be queried via contacts!')">
+                            <span>View Details</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 3: Job Portal -->
+                <div class="project-card-v2 glass-card animate-on-scroll">
+                    <div class="project-card-header">
+                        <div class="project-status-badge">Web Application</div>
+                        <svg class="project-card-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                    </div>
+                    <div class="project-card-body">
+                        <h3 class="project-name">Job Portal</h3>
+                        <p class="project-desc">A responsive digital directory application facilitating fast networking connections between tech recruiters and matching candidates.</p>
+                        <div class="project-tags">
+                            <span class="tag">Full Stack</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">HTML/JS</span>
+                        </div>
+                    </div>
+                    <div class="project-card-footer">
+                        <button class="btn btn-card" onclick="alert('Job Portal project preview is currently offline. Code repo can be queried via contacts!')">
+                            <span>View Details</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 4: Explore Accessories -->
+                <div class="project-card-v2 glass-card animate-on-scroll">
+                    <div class="project-card-header">
+                        <div class="project-status-badge">Figma Prototype</div>
+                        <svg class="project-card-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <div class="project-card-body">
+                        <h3 class="project-name">Explore Accessories</h3>
+                        <p class="project-desc">A modern, aesthetically satisfying UI design for a shopping application, showcasing refined spacing, color palettes, and glassmorphism elements.</p>
+                        <div class="project-tags">
+                            <span class="tag">UI/UX</span>
+                            <span class="tag">Figma Prototype</span>
+                            <span class="tag">Mobile Design</span>
+                        </div>
+                    </div>
+                    <div class="project-card-footer">
+                        <button class="btn btn-card" onclick="alert('Explore Accessories Figma prototype is currently private. Send a request to view!')">
+                            <span>View Prototype</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 5: Mini Projects (Calculator & Todo) -->
+                <div class="project-card-v2 glass-card animate-on-scroll">
+                    <div class="project-card-header">
+                        <div class="project-status-badge">Interactive Apps</div>
+                        <svg class="project-card-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg>
+                    </div>
+                    <div class="project-card-body">
+                        <h3 class="project-name">Interactive Calculator & To-Do</h3>
+                        <p class="project-desc">A suite of fundamental interactive frontend widgets including a fully-functional standard calculator and a responsive browser task manager.</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML & CSS</span>
+                            <span class="tag">Vanilla JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="project-card-footer">
+                        <button class="btn btn-primary btn-card" onclick="openCalculatorModal()">
+                            <span>Launch Calculator</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CALCULATOR MODAL -->
+    <div id="calcModal" class="modal">
+        <div class="modal-overlay" onclick="closeCalculatorModal()"></div>
+        <div class="calc-box glass-card animate-scale-up">
+            <div class="calc-header">
+                <h3>Standard Calculator</h3>
+                <button onclick="closeCalculatorModal()" class="close-btn" aria-label="Close Calculator">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="close-svg"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
+            </div>
+            <input type="text" id="display" class="calc-display" readonly placeholder="0">
+            <div class="calc-buttons">
+                <button onclick="clearDisplay()" class="calc-btn action-btn">C</button>
+                <button onclick="press('(')" class="calc-btn action-btn">(</button>
+                <button onclick="press(')')" class="calc-btn action-btn">)</button>
+                <button onclick="press('/')" class="calc-btn operator-btn">÷</button>
+
+                <button onclick="press('7')" class="calc-btn">7</button>
+                <button onclick="press('8')" class="calc-btn">8</button>
+                <button onclick="press('9')" class="calc-btn">9</button>
+                <button onclick="press('*')" class="calc-btn operator-btn">×</button>
+
+                <button onclick="press('4')" class="calc-btn">4</button>
+                <button onclick="press('5')" class="calc-btn">5</button>
+                <button onclick="press('6')" class="calc-btn">6</button>
+                <button onclick="press('-')" class="calc-btn operator-btn">-</button>
+
+                <button onclick="press('1')" class="calc-btn">1</button>
+                <button onclick="press('2')" class="calc-btn">2</button>
+                <button onclick="press('3')" class="calc-btn">3</button>
+                <button onclick="press('+')" class="calc-btn operator-btn">+</button>
+
+                <button onclick="press('0')" class="calc-btn double">0</button>
+                <button onclick="press('.')" class="calc-btn">.</button>
+                <button onclick="calculate()" class="calc-btn equal-btn">=</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- CERTIFICATIONS SECTION -->
+    <section class="certifications section" id="certifications">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Certifications</h2>
+                <div class="section-subtitle">Formal recognitions and course accomplishments</div>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="certifications-grid">
+                <!-- Cert 1 -->
+                <div class="cert-card glass-card animate-on-scroll">
+                    <div class="cert-header">
+                        <div class="cert-icon-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="cert-svg"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        <span class="cert-org">NPTEL</span>
+                    </div>
+                    <h3 class="cert-name">Cloud Computing</h3>
+                    <div class="cert-meta">
+                        <span class="cert-score">Score: 75%</span>
+                    </div>
+                </div>
+
+                <!-- Cert 2 -->
+                <div class="cert-card glass-card animate-on-scroll">
+                    <div class="cert-header">
+                        <div class="cert-icon-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="cert-svg"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        <span class="cert-org">NPTEL</span>
+                    </div>
+                    <h3 class="cert-name">Internet of Things</h3>
+                    <div class="cert-meta">
+                        <span class="cert-score">Score: 73%</span>
+                    </div>
+                </div>
+
+                <!-- Cert 3 -->
+                <div class="cert-card glass-card animate-on-scroll">
+                    <div class="cert-header">
+                        <div class="cert-icon-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="cert-svg"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+                        </div>
+                        <span class="cert-org">Industry Intern</span>
+                    </div>
+                    <h3 class="cert-name">Web Development Internship Certificate</h3>
+                    <div class="cert-meta">
+                        <span class="cert-badge">Completed</span>
+                    </div>
+                </div>
+
+                <!-- Cert 4 -->
+                <div class="cert-card glass-card animate-on-scroll">
+                    <div class="cert-header">
+                        <div class="cert-icon-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="cert-svg"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+                        </div>
+                        <span class="cert-org">Industry Intern</span>
+                    </div>
+                    <h3 class="cert-name">Java Full Stack Internship Certificate</h3>
+                    <div class="cert-meta">
+                        <span class="cert-badge">Completed</span>
+                    </div>
+                </div>
+
+                <!-- Cert 5 -->
+                <div class="cert-card glass-card animate-on-scroll">
+                    <div class="cert-header">
+                        <div class="cert-icon-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="cert-svg"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                        </div>
+                        <span class="cert-org">Technical Board</span>
+                    </div>
+                    <h3 class="cert-name">Typewriting English</h3>
+                    <div class="cert-meta">
+                        <span class="cert-score">First Class with Distinction</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LEADERSHIP & COMMUNITY SECTION -->
+    <section class="leadership section" id="leadership">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Leadership & Community</h2>
+                <div class="section-subtitle">Volunteering and leadership roles within technical communities</div>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="leadership-grid">
+                <!-- Ambassador Card -->
+                <div class="leadership-card glass-card animate-on-scroll">
+                    <div class="leadership-header">
+                        <div class="leadership-icon-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="lead-svg"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        </div>
+                        <div>
+                            <span class="lead-org">Redrob</span>
+                            <h3 class="lead-role">Campus Ambassador</h3>
+                        </div>
+                    </div>
+                    <p class="lead-desc">
+                        Represented Redrob on campus and actively promoted software developer career opportunities. Connected students with relevant industry internship and placement initiatives.
+                    </p>
+                </div>
+
+                <!-- GDG Card -->
+                <div class="leadership-card glass-card animate-on-scroll">
+                    <div class="leadership-header">
+                        <div class="leadership-icon-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="lead-svg"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+                        </div>
+                        <div>
+                            <span class="lead-org">Google Developer Groups</span>
+                            <h3 class="lead-role">Active GDG Member</h3>
+                        </div>
+                    </div>
+                    <p class="lead-desc">
+                        Participated in specialized technical sessions, developer workshops, and community networking events. Contributed to learning groups and project support circles.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACHIEVEMENTS SECTION -->
+    <section class="achievements section" id="achievements">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Achievements</h2>
+                <div class="section-subtitle">Milestones that validate my engineering capability</div>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="achievements-timeline">
+                <!-- Achievement 1 -->
+                <div class="ach-item glass-card animate-on-scroll">
+                    <div class="ach-badge">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="ach-svg"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    </div>
+                    <div class="ach-content">
+                        <span class="ach-meta">Bannari Amman Institute of Tech</span>
+                        <h3>Second Prize - Hackathon</h3>
+                        <p>Won second place in a regional level software/design hackathon competing against multiple university engineering teams.</p>
+                    </div>
+                </div>
+
+                <!-- Achievement 2 -->
+                <div class="ach-item glass-card animate-on-scroll">
+                    <div class="ach-badge">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="ach-svg"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+                    </div>
+                    <div class="ach-content">
+                        <span class="ach-meta">Industry Verification</span>
+                        <h3>Two Technical Internships</h3>
+                        <p>Successfully completed professional internships in both Frontend Web Design and Java Full Stack Developer ecosystems.</p>
+                    </div>
+                </div>
+
+                <!-- Achievement 3 -->
+                <div class="ach-item glass-card animate-on-scroll">
+                    <div class="ach-badge">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="ach-svg"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                    </div>
+                    <div class="ach-content">
+                        <span class="ach-meta">Corporate & Academic</span>
+                        <h3>Leadership Milestones</h3>
+                        <p>Successfully served as the Redrob Campus Ambassador and remained an active contributor to the Google Developer Group circle.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="section-subtitle">Feel free to reach out for collaborations or internship opportunities</div>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Contact Info -->
+                <div class="contact-info-panel glass-card animate-on-scroll">
+                    <h3>Contact Information</h3>
+                    <p>Have an exciting opportunity or project? Drop me a line!</p>
+                    
+                    <div class="contact-info-list">
+                        <!-- Phone -->
+                        <div class="contact-info-item">
+                            <div class="info-icon-wrapper">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="info-icon"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <div class="info-details">
+                                <span class="info-label">Phone</span>
+                                <a href="tel:9952266592" class="info-value">+91 99522 66592</a>
+                            </div>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="contact-info-item">
+                            <div class="info-icon-wrapper">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="info-icon"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            </div>
+                            <div class="info-details">
+                                <span class="info-label">Email</span>
+                                <a href="mailto:madhukavi786@gmail.com" class="info-value">madhukavi786@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <!-- Address -->
+                        <div class="contact-info-item">
+                            <div class="info-icon-wrapper">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="info-icon"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div class="info-details">
+                                <span class="info-label">Address</span>
+                                <span class="info-value">Amritha Nagar, Maniviluthan, Thalaivasal, Salem - 636112</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links-wrapper">
+                        <h4>Find me online</h4>
+                        <div class="social-links">
+                            <a href="https://linkedin.com/in/madhumitha-prabu" target="_blank" aria-label="LinkedIn Profile">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="social-svg"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                            </a>
+                            <a href="https://github.com/madhumitha-prabu" target="_blank" aria-label="GitHub Profile">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="social-svg"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Panel -->
+                <div class="contact-form-panel glass-card animate-on-scroll">
+                    <h3>Send a Message</h3>
+                    <form id="contactForm" onsubmit="handleFormSubmit(event)">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" required placeholder="e.g. John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" required placeholder="e.g. johndoe@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" required placeholder="Describe your inquiry..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <span>Send Message</span>
+                            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                        </button>
+                    </form>
+                    <div id="formSuccess" class="form-success-alert">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="success-icon"><polyline points="20 6 9 17 4 12"/></svg>
+                        <div>
+                            <h4>Message Sent!</h4>
+                            <p>Thank you. Madhumitha will contact you shortly.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="footer-copyright">&copy; 2026 Madhumitha Prabu. All rights reserved.</p>
+            <p class="footer-design">Designed & Built with HTML5, CSS3, & JS</p>
+            <a href="#" class="back-to-top" aria-label="Back to top">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="top-svg"><polyline points="18 15 12 9 6 15"/></svg>
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
